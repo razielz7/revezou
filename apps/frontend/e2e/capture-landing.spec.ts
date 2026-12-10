@@ -107,6 +107,16 @@ async function mockPanel(page: Page) {
       return json(previous ? { ...monthReport, totalRevenue: monthReport.totalRevenue * 0.84 } : monthReport)
     }
     if (url.pathname === '/customers') return json(customers)
+    const agendaMatch = url.pathname.match(/^\/courts\/(c\d)\/agenda$/)
+    if (agendaMatch) {
+      const priceRules = Array.from({ length: 7 }, (_, d) => ({ id: `p${d}`, courtId: agendaMatch[1], dayOfWeek: d, startMinute: 480, endMinute: 1380, pricePerHour: '120' }))
+      return json({
+        reservations: todayReservations.filter((r) => r.courtId === agendaMatch[1]),
+        maintenanceBlocks: [],
+        priceRules,
+        recurringMaintenanceBlocks: [],
+      })
+    }
     return route.fulfill({ status: 404, json: { message: 'não mockado' } })
   })
 }
@@ -147,12 +157,15 @@ test.beforeAll(() => mkdirSync(OUT, { recursive: true }))
 test('painel · visão geral', async ({ page }) => {
   await page.setViewportSize({ width: 1360, height: 860 })
   await page.addInitScript(() => {
+    localStorage.setItem('jogae_painel_scheme', 'light')
     localStorage.setItem('jogae_token', 'demo')
     localStorage.setItem('jogae_user', JSON.stringify({ id: 'o1', name: 'Marcos Silva', email: 'marcos@arena.test', role: 'COURT_OWNER' }))
   })
+  // Relógio fixo às 15h40, para a grade mostrar reservas a caminho e a linha de "agora" no meio do dia.
+  await page.clock.setFixedTime(at(15, 40))
   await mockPanel(page)
   await page.goto('/painel')
-  await page.locator('.overview-page__hero').waitFor()
+  await page.getByRole('heading', { name: 'Hoje' }).first().waitFor()
   await page.waitForTimeout(600)
   await page.screenshot({ path: `${OUT}/painel.jpg`, type: 'jpeg', quality: 86 })
 })
