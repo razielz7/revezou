@@ -78,7 +78,7 @@ export default function Hero() {
             <span />
           </div>
           <img
-            src="/landing/painel.jpg"
+            src="/landing/painel.jpg?v=2"
             width={1360}
             height={860}
             alt="Painel do Revezou com faturamento do mês, ocupação e as reservas de hoje"
@@ -88,7 +88,7 @@ export default function Hero() {
 
         <div className="hero__phone" data-drift="fast">
           <img
-            src="/landing/quadra.jpg"
+            src="/landing/quadra.jpg?v=2"
             width={390}
             height={844}
             alt="Página de reserva de uma quadra, vista no celular"

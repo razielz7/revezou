@@ -2,7 +2,7 @@
  * - Navegação (HTML): rede primeiro; sem rede, mostra /offline.html.
  * - /assets/* (arquivos com hash no nome): cache primeiro.
  * - API (/api) e qualquer outra origem: nunca passam pelo cache (dados sempre frescos, sem vazar sessão). */
-const VERSION = 'v1'
+const VERSION = 'v2'
 const STATIC_CACHE = `jogae-static-${VERSION}`
 const PRECACHE = ['/offline.html', '/offline.css', '/favicon.svg', '/icons/icon-192.png', '/icons/icon-512.png']
 
