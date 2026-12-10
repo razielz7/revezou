@@ -9,7 +9,7 @@ Documentação completa (arquitetura, modelo de dados, funcionalidades): [docs/D
 ## Estrutura
 
 ```
-jogae-sports/
+revezou/
 ├── apps/
 │   ├── backend/    → NestJS + Prisma (PostgreSQL)
 │   └── frontend/   → React + Vite
