@@ -35,7 +35,7 @@ export default function ClientsScreen() {
 
   return (
     <>
-      <Header title="Clientes" subtitle="Quem contrata o Jogaê. Reservas e valores dos últimos 30 dias." />
+      <Header title="Clientes" subtitle="Quem contrata o Revezou. Reservas e valores dos últimos 30 dias." />
       <DemoToggle />
       <div className="plataforma-toolbar">
         <div className="plataforma-chips" role="group" aria-label="Filtrar por situação">

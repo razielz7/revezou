@@ -15,7 +15,7 @@ export default function EmbedLayout() {
     if (value) overrides.set(key, value)
   })
   const auto = searchParams.get('theme') === 'auto'
-  // Sem ?theme=auto nem parâmetros, o embed segue neutro (tema Jogaê), como sempre foi.
+  // Sem ?theme=auto nem parâmetros, o embed segue neutro (tema Revezou), como sempre foi.
   useStoreTheme(slug, { enabled: auto || overrides.size > 0, query: overrides.toString() })
 
   return (
@@ -24,7 +24,7 @@ export default function EmbedLayout() {
         <Outlet context={{ basePath: `/${slug}/embed` }} />
       </div>
       <a href={`/${slug}`} target="_blank" rel="noreferrer" className="embed-layout__footer">
-        Feito com Jogaê
+        Feito com Revezou
       </a>
     </div>
   )

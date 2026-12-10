@@ -72,7 +72,7 @@ export default function ReceiptModal({
           </button>
         </div>
         <p className="receipt-modal__hint">Mostre este comprovante na arena se precisar.</p>
-        <p className="receipt-modal__powered">Emitido por Jogaê</p>
+        <p className="receipt-modal__powered">Emitido por Revezou</p>
         {shareResult === 'copied' && (
           <p className="booking-modal__hint receipt-modal__no-print">Link copiado! Cole numa conversa.</p>
         )}

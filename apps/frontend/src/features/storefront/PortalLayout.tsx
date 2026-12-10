@@ -65,10 +65,10 @@ export default function PortalLayout() {
                 {(storeName ?? 'J').trim().charAt(0).toUpperCase()}
               </span>
             )}
-            <span className="portal__logo-name">{storeName ?? 'Jogaê'}</span>
+            <span className="portal__logo-name">{storeName ?? 'Revezou'}</span>
           </Link>
         ) : (
-          <span className="portal__logo">Jogaê</span>
+          <span className="portal__logo">Revezou</span>
         )}
         <nav className="portal__nav-links">
           {!showTabs && (

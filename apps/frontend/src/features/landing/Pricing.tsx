@@ -63,7 +63,7 @@ const GUARANTEES = [
 ]
 
 export default function Pricing() {
-  const whatsapp = whatsappLink('Oi! Quero tirar uma dúvida sobre os planos do Jogaê.')
+  const whatsapp = whatsappLink('Oi! Quero tirar uma dúvida sobre os planos do Revezou.')
   const contactHref = whatsapp ?? (SITE.contactEmail ? `mailto:${SITE.contactEmail}` : null)
 
   return (

@@ -343,7 +343,7 @@ export default function ReportsPage() {
           </div>
 
           <p className="reports-page__note">
-            Faturamento = soma do valor das reservas não canceladas no período (inclui faltas e dias futuros do período). O Jogaê ainda não registra pagamentos, por isso não há forma de pagamento nem valor a receber.
+            Faturamento = soma do valor das reservas não canceladas no período (inclui faltas e dias futuros do período). O Revezou ainda não registra pagamentos, por isso não há forma de pagamento nem valor a receber.
           </p>
 
           <section className="card reports-page__chart-card" aria-labelledby="chart-daily">

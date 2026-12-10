@@ -12,6 +12,7 @@ import { Basketball, CalendarIcon, SoccerBall, Stopwatch, TennisBall, Trophy, Vo
 import { SITE, whatsappLink } from '../../shared/lib/site'
 import { useScrollReveal } from '../../shared/hooks/useScrollReveal'
 import './LandingPage.css'
+import { BrandName } from '../../shared/components/Brand'
 
 const AGENDA_ROWS = [
   { hour: '18h', slots: [true, false, true] },
@@ -116,7 +117,7 @@ function Features() {
     <section className="landing__features" id="funcionalidades">
       <h2>Tudo que você precisa pra administrar sua quadra</h2>
       <p className="landing__features-subtitle">
-        O Jogaê reúne as ferramentas essenciais pra você parar de perder tempo com
+        O Revezou reúne as ferramentas essenciais pra você parar de perder tempo com
         planilha e WhatsApp.
       </p>
 
@@ -177,7 +178,9 @@ export default function LandingPage() {
         Pular para o conteúdo
       </a>
       <header className="landing__nav">
-        <span className="landing__logo">Jogaê</span>
+        <span className="landing__logo">
+          <BrandName markSize={30} />
+        </span>
         <nav className="landing__nav-links">
           <a href="#funcionalidades">Funcionalidades</a>
           <Link to="/login" className="landing__nav-login">
@@ -217,7 +220,7 @@ export default function LandingPage() {
       <footer className="landing__footer">
         <div className="landing__footer-columns">
           <div className="landing__footer-brand">
-            <strong>Jogaê</strong>
+            <strong>Revezou</strong>
             <p>Agenda, reservas online e financeiro da sua quadra num só painel.</p>
           </div>
           <nav className="landing__footer-col" aria-label="Produto">
@@ -251,7 +254,7 @@ export default function LandingPage() {
           )}
         </div>
         <p className="landing__footer-bottom">
-          © 2026 Jogaê. Todos os direitos reservados.
+          © 2026 Revezou. Todos os direitos reservados.
           {SITE.cnpj && ` · CNPJ ${SITE.cnpj}`}
         </p>
       </footer>

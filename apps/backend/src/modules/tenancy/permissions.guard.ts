@@ -37,7 +37,7 @@ export class PermissionsGuard implements CanActivate {
       !READ_METHODS.includes(request.method)
     ) {
       throw new ForbiddenException(
-        'Conta suspensa: o painel está disponível só para consulta. Fale com o suporte do Jogaê.',
+        'Conta suspensa: o painel está disponível só para consulta. Fale com o suporte do Revezou.',
       );
     }
     return true;

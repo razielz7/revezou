@@ -45,7 +45,7 @@ function Shell() {
       <a className="plataforma-skip" href="#conteudo">Pular para o conteúdo</a>
       <nav className="plataforma-menu" aria-label="Plataforma">
         <p className="plataforma-brand">
-          Jogaê <small>{me.data ? me.data.name : 'Plataforma'}</small>
+          Revezou <small>{me.data ? me.data.name : 'Plataforma'}</small>
         </p>
         {LINKS.map((link) => (
           <NavLink key={link.to} to={link.to} className="plataforma-menu__link">

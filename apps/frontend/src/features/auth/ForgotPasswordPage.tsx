@@ -44,7 +44,7 @@ export default function ForgotPasswordPage() {
       headline="Esqueceu sua senha?"
       subtitle="Sem problema. A gente te ajuda a voltar pro seu painel em poucos passos."
     >
-      <div className="auth__brand">Jogaê - Gestão</div>
+      <div className="auth__brand">Revezou - Gestão</div>
 
       <h1>Esqueci minha senha</h1>
       <p className="auth__subtitle">Digite o e-mail da sua conta para pedir uma nova senha.</p>
@@ -53,7 +53,7 @@ export default function ForgotPasswordPage() {
 
       {sent ? (
         <div className="auth__field">
-          <p>Pedido registrado. O envio por e-mail ainda não está disponível: fale com o suporte do Jogaê para redefinir a senha.</p>
+          <p>Pedido registrado. O envio por e-mail ainda não está disponível: fale com o suporte do Revezou para redefinir a senha.</p>
           {devLink && (
             <p style={{ fontSize: 13, opacity: 0.75, wordBreak: 'break-all' }}>
               (ambiente de teste, sem provedor de e-mail configurado ainda —{' '}

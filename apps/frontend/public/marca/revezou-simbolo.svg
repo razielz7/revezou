@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Revezou (prévia)</title>
+  <rect width="64" height="64" rx="14" fill="#00182e"/>
+  <g stroke="#ffffff" stroke-width="3"><rect x="11" y="16" width="42" height="32" rx="3"/><path d="M32 16v6.5M32 41.5V48"/></g>
+  <g stroke="#acec00" stroke-width="3.5"><path d="M22.82 29.54A9.5 9.5 0 0 1 41.18 29.54M41.18 34.46A9.5 9.5 0 0 1 22.82 34.46"/>
+  <path fill="#acec00" stroke-width="1" d="M42.06 32.82L43.88 28.82L38.48 30.26ZM21.94 31.18L20.12 35.18L25.52 33.74Z"/></g>
+</svg>

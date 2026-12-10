@@ -10,7 +10,7 @@
 const env = import.meta.env
 
 export const SITE = {
-  name: 'Jogaê',
+  name: 'Revezou',
   contactEmail: (env.VITE_CONTACT_EMAIL as string | undefined) || null,
   whatsapp: ((env.VITE_WHATSAPP as string | undefined) || '').replace(/\D/g, '') || null,
   cnpj: (env.VITE_CNPJ as string | undefined) || null,
@@ -18,5 +18,5 @@ export const SITE = {
   legalUpdatedAt: '13/10/2026',
 }
 
-export const whatsappLink = (message = 'Oi! Quero conhecer o Jogaê.') =>
+export const whatsappLink = (message = 'Oi! Quero conhecer o Revezou.') =>
   SITE.whatsapp ? `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}` : null

@@ -57,7 +57,7 @@ function initialTheme(slug: string | null): StoreTheme | null {
 /**
  * Carrega o tema da lojinha e aplica as variáveis CSS no <html> enquanto a rota
  * da lojinha estiver montada (modais renderizados fora do wrapper herdam também).
- * Nunca é usado no painel do dono. Sem slug ou sem tema → mantém o padrão Jogaê.
+ * Nunca é usado no painel do dono. Sem slug ou sem tema → mantém o padrão Revezou.
  */
 export function useStoreTheme(
   slug: string | null | undefined,
@@ -182,7 +182,7 @@ export interface StoredTheme extends ThemeInput {
 
 /** Mesmos presets do backend (theme.util.ts); só pra mostrar as amostras de cor na escolha. */
 export const THEME_PRESET_OPTIONS = [
-  { key: 'jogae', label: 'Jogaê', swatch: ['var(--swatch-jogae-a)', 'var(--swatch-jogae-b)'] },
+  { key: 'jogae', label: 'Revezou', swatch: ['var(--swatch-jogae-a)', 'var(--swatch-jogae-b)'] },
   { key: 'quadra', label: 'Quadra', swatch: ['var(--swatch-quadra-a)', 'var(--swatch-quadra-b)'] },
   { key: 'areia', label: 'Areia', swatch: ['var(--swatch-areia-a)', 'var(--swatch-areia-b)'] },
   { key: 'noite', label: 'Noite', swatch: ['var(--swatch-noite-a)', 'var(--swatch-noite-b)'] },

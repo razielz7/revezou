@@ -346,7 +346,7 @@ export function buildStoredTheme(
   };
 }
 
-/** Tema padrão Jogaê, usado quando a lojinha não personalizou nada. */
+/** Tema padrão Revezou, usado quando a lojinha não personalizou nada. */
 export function defaultTheme(): StoredTheme {
   return buildStoredTheme({ preset: DEFAULT_PRESET });
 }

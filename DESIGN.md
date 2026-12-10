@@ -1,7 +1,7 @@
 ---
-name: Jogaê
+name: Revezou
 version: 1.0
-description: Identidade visual do Jogaê, plataforma de agenda e reservas para quadras esportivas.
+description: Identidade visual do Revezou, plataforma de agenda e reservas para quadras esportivas.
 # Fonte única dos valores: apps/frontend/src/styles/tokens.css. Este arquivo documenta e explica;
 # se os dois divergirem, vale o tokens.css (o lint de hex só deixa cor em tokens.css).
 colors:
@@ -37,27 +37,27 @@ spacing:
   section-landing: "8vw 6vw"
 ---
 
-# Jogaê — Design
+# Revezou — Design
 
 ## Visão geral
 
-O Jogaê é uma ferramenta de trabalho do dono de quadra, e ao mesmo tempo a vitrine que o jogador usa para reservar.
+O Revezou é uma ferramenta de trabalho do dono de quadra, e ao mesmo tempo a vitrine que o jogador usa para reservar.
 A sensação que o visual deve passar é **de esporte e de organização**: energia (lima e azul vivos), mas com a
 calma de um painel que funciona (muito espaço, texto claro, nada decorativo sem função).
 
-O nome da marca é **Jogaê**, sem "Sports". Em textos curtos usa-se só "Jogaê"; quando for preciso dizer o que ele
+O nome da marca é **Revezou**, sem "Sports". Em textos curtos usa-se só "Revezou"; quando for preciso dizer o que ele
 faz, vem uma frase ao lado ("reservas e gestão de quadras"), não um sufixo no nome.
 
 Dois públicos, dois níveis de ousadia:
 
 - **Landing e telas do dono:** identidade completa (azul, lima, navy, movimento comedido).
-- **Lojinha do estabelecimento:** a marca do dono manda. O Jogaê aparece só em "Feito com Jogaê" e no comprovante.
+- **Lojinha do estabelecimento:** a marca do dono manda. O Revezou aparece só em "Feito com Revezou" e no comprovante.
 
 ## Cores
 
 **Duas famílias que nunca se misturam** (regra do `tokens.css`):
 
-1. **Marca (`--brand-*`)** muda por lojinha quando o dono escolhe um tema (presets Jogaê, Quadra, Areia, Noite e
+1. **Marca (`--brand-*`)** muda por lojinha quando o dono escolhe um tema (presets Revezou, Quadra, Areia, Noite e
    Clássico). Serve para seleção, links, preço, hero e botão de ação.
 2. **Semântica (`--color-positive/negative/warning/info/rating`)** tem significado fixo (sucesso, erro, aviso,
    informação, estrela). Nunca muda com o tema e nunca é usada como decoração.
@@ -108,7 +108,7 @@ derivada no backend. O painel do dono continua claro.
 
 - **Casca:** barra lateral e página no mesmo fundo (`--color-sidebar`), o conteúdo num painel arredondado com borda fina (`--color-background`) e os cartões um degrau acima (`--color-surface`). Três degraus de azul-navy, sem sombra.
 - **Menu:** 5 áreas em 2 grupos, "Dia a dia" (Hoje, Quadras, Clientes) e "Negócio" (Financeiro, Configurar). Item ativo em azul, selo com a contagem de reservas de hoje, recolhe para ícones (botão e Ctrl+B), vira gaveta no celular. Telas que moram dentro de uma área aparecem como abas no topo do conteúdo: Quadras (Quadras, Agenda da semana, Equipamentos), Clientes (Clientes, Avaliações, Cupons). Configurar tem só 3 itens (Arena, Lojinha com Página e Aparência, Equipe); a meta do mês é editada no Financeiro e os preços em lote em Quadras (links antigos `?aba=precos` e `?aba=metas` redirecionam).
-- **Grade do dia (assinatura do produto):** quadras em linhas, horas em colunas, linha de "agora". Aqui a lima também aparece nos blocos de reserva, porque é dado e é o traço do Jogaê (o mesmo da mini-agenda da landing). Fora disso, a lima continua só no botão principal. Horas já passadas ficam apagadas; no celular a grade rola sozinha até o "agora".
+- **Grade do dia (assinatura do produto):** quadras em linhas, horas em colunas, linha de "agora". Aqui a lima também aparece nos blocos de reserva, porque é dado e é o traço do Revezou (o mesmo da mini-agenda da landing). Fora disso, a lima continua só no botão principal. Horas já passadas ficam apagadas; no celular a grade rola sozinha até o "agora".
   - **Estados legíveis (G02):** o que dá para fazer é o mais forte: horário livre tem borda azul-clara, fundo levemente tingido e "+" sempre visível; o que já passou quase some (contorno de 8%, sem "+"); sem preço fica hachurado. Reservado = lima; concluída e faltou têm fundo escuro com borda da própria cor e símbolo no texto (✓ e ✕); manutenção tem hachura âmbar e a palavra. O significado nunca depende só da cor. Contrastes do texto conferidos no tema escuro (7,4:1 a 8,3:1).
   - **Legenda antes da grade**, compacta, mostrando só os estados que existem naquela tela (Reservado e Livre sempre; Concluída, Faltou, Manutenção, Já passou e Sem preço quando aparecem). Cada amostra repete o estilo da célula.
   - **Regra de "já passou":** o mesmo do servidor e da agenda semanal: horário que já começou não tem botão, inclusive a hora corrente; "Nova reserva" oferece os meios-horários que ainda restam.
@@ -138,7 +138,7 @@ derivada no backend. O painel do dono continua claro.
 - **Lote final de ajustes (relatório de UX de 13/10):**
   - **Lojinha:** cabeçalho do celular numa linha só (nome da arena em até duas linhas), filtro de esportes com esmaecido na borda, comodidades como chips visíveis com "+N mais" e um só "Como chegar". Card da quadra mostra "a partir de R$ X/h" só quando existe horário mais caro (o servidor devolve `priceVaries`). Horários de 30 em 30 min começam só com os da hora cheia, com "Mostrar todos os horários (+N)" (o escolhido nunca some). Horário livre ganhou contorno visível e preço em 13 px; ocupado ficou tracejado.
   - **Reserva do cliente:** "Seus dados" (nome e telefone) vem logo depois de "Sua reserva"; o passo do código diz para qual número foi e permite corrigir. O texto não cita SMS nem WhatsApp porque o envio real ainda não existe (o servidor só registra o código).
-  - **Identidade da arena:** o assistente se apresenta como "Assistente {arena}" e usa a logo ou a inicial; termos e privacidade abrem dentro da lojinha (`/{slug}/termos`, `/{slug}/privacidade`) com as cores e o cabeçalho da arena, com "Quem opera a plataforma" e o crédito "Feito com Jogaê" no rodapé.
+  - **Identidade da arena:** o assistente se apresenta como "Assistente {arena}" e usa a logo ou a inicial; termos e privacidade abrem dentro da lojinha (`/{slug}/termos`, `/{slug}/privacidade`) com as cores e o cabeçalho da arena, com "Quem opera a plataforma" e o crédito "Feito com Revezou" no rodapé.
   - **Gestão:** nova **Agenda da semana** (aba em Quadras) com todas as quadras, um bloco por dia reaproveitando a grade do dia (mesmos dados e formulários; dias passados recolhidos e sem "+"); a grade de Hoje também não oferece horário em dia passado. Cards de Quadras com reservas e ocupação dos próximos 7 dias e o card inteiro clicável (botão Editar à parte). Ctrl+K acha qualquer tela por apelidos ("desconto", "cor", "preço"…) e as telas de cada quadra. Configurar em três grupos (Sua arena, Lojinha do cliente, No dia a dia) e "Horário de funcionamento" na aba Arena. Em Cupons, "Remover" é um botão com texto e confirmação (diferente de "Desativar"); em Equipe e Equipamentos só existe Desativar, com a lista "Desativados" e "Reativar". Financeiro sem o bloco repetido de ranking das quadras e com a nota do que é faturamento (não há registro de pagamentos). Valores em reais sempre no formato brasileiro, e o exemplo de telefone é neutro, (11) 91234-5678.
 
 ### Configurar (padrões)
@@ -213,7 +213,7 @@ Preferir `animation-timeline: view()` dentro de `@supports`, para que navegadore
 - Cinza mudo (`--color-text-muted`) em texto que precisa ser lido.
 - Animar largura, altura, margem ou blur grande; mais de um botão lima na mesma seção.
 - Misturar a família de marca com a semântica (usar verde de "positivo" como cor de marca, por exemplo).
-- Chamar a marca de "Jogaê Sports".
+- Chamar a marca de "Revezou Sports".
 
 ## Onde está cada coisa
 

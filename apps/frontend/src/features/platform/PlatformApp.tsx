@@ -9,7 +9,7 @@ import OverviewScreen from './OverviewScreen'
 import PasswordScreen from './PasswordScreen'
 import './platform.css'
 
-/** Área de quem opera o Jogaê. Carregada só quando alguém abre /plataforma. */
+/** Área de quem opera o Revezou. Carregada só quando alguém abre /plataforma. */
 export default function PlatformApp() {
   useDocumentTitle('Plataforma')
 

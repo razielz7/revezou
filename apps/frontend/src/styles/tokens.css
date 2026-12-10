@@ -9,7 +9,7 @@
  *    fixo (sucesso, erro, aviso, informação). Nunca muda com o tema.
  */
 :root {
-  /* ---- MARCA (padrão Jogaê; sobrescrita por loja em /:slug/**) ---- */
+  /* ---- MARCA (padrão Revezou; sobrescrita por loja em /:slug/**) ---- */
   --brand-primary: #013ff6;
   --brand-50: #e8edff;
   --brand-600: #0132c4;
@@ -124,7 +124,7 @@
 }
 
 /*
- * Painel do dono ("Jogaê Gestão"): o claro usa os neutros do :root; o escuro (padrão, `data-scheme="dark"` no
+ * Painel do dono ("Revezou Gestão"): o claro usa os neutros do :root; o escuro (padrão, `data-scheme="dark"` no
  * .painel, escolha salva em lib/panelTheme.ts) é azul-navy. Só neutros e semântica mudam; a marca (--brand-*) fica.
  * Regras: fundo < card < superfície elevada (cada degrau um pouco mais claro); a lima fica SÓ no botão principal;
  * o item ativo do menu e a seleção são azul (--brand-primary). Contrastes conferidos (AA): texto 14,1:1,

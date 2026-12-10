@@ -8,7 +8,7 @@ import { PlatformMetricsService } from './metrics/platform-metrics.service';
 import { PlatformOrganizationsController } from './organizations/platform-organizations.controller';
 import { PlatformOrganizationsService } from './organizations/platform-organizations.service';
 
-/** Área de quem opera o Jogaê (`/platform`). */
+/** Área de quem opera o Revezou (`/platform`). */
 @Module({
   controllers: [
     PlatformAuthController,

@@ -10,6 +10,7 @@ import './PainelLayout.css'
 import '../../shared/panel/panel-kit.css'
 import '../../shared/panel/config-kit.css'
 import CommandPalette from './CommandPalette'
+import { BrandName } from '../../shared/components/Brand'
 
 export interface PainelContext {
   user: AuthUser
@@ -387,7 +388,7 @@ export default function PainelLayout() {
     <div className={`painel${collapsed ? ' painel--collapsed' : ''}`} data-scheme={scheme}>
       <aside className="painel__sidebar">
         <span className="painel__brand">
-          Jogaê <small>Gestão</small>
+          <BrandName /> <small>Gestão</small>
         </span>
         {renderNav(collapsed)}
         {userBlock}
@@ -408,7 +409,7 @@ export default function PainelLayout() {
       >
         <div className="painel__drawer-inner">
           <span className="painel__brand">
-            Jogaê <small>Gestão</small>
+            <BrandName /> <small>Gestão</small>
           </span>
           {renderNav(false)}
           {userBlock}
@@ -446,7 +447,9 @@ export default function PainelLayout() {
           >
             <IconMenu />
           </button>
-          <span className="painel__topbar-brand">Jogaê</span>
+          <span className="painel__topbar-brand">
+            <BrandName markSize={24} />
+          </span>
           <button
             type="button"
             className="painel__icon-button"

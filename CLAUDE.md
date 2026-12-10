@@ -13,4 +13,4 @@ Mensagens de commit e descrições de PR devem terminar no conteúdo normal (res
 
 ## Design
 
-Toda interface nova (landing, painel, lojinha) segue o `DESIGN.md` na raiz deste repositório: identidade, papéis das cores, tipografia, regras de movimento e acessibilidade. Os valores vivem em `apps/frontend/src/styles/tokens.css` (único lugar com cor hex; o `npm run lint` falha se aparecer outra). Qualquer valor fora do `DESIGN.md` precisa de justificativa no commit. A marca se escreve **Jogaê**, sem "Sports".
+Toda interface nova (landing, painel, lojinha) segue o `DESIGN.md` na raiz deste repositório: identidade, papéis das cores, tipografia, regras de movimento e acessibilidade. Os valores vivem em `apps/frontend/src/styles/tokens.css` (único lugar com cor hex; o `npm run lint` falha se aparecer outra). Qualquer valor fora do `DESIGN.md` precisa de justificativa no commit. A marca se escreve **Revezou**, sem "Sports".

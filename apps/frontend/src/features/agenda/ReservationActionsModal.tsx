@@ -124,8 +124,8 @@ export default function ReservationActionsModal({
                 href={buildGoogleCalendarUrl({
                   title: reservation.guestName ? `${courtName} — ${reservation.guestName}` : courtName,
                   details: reservation.guestPhone
-                    ? `Reserva no Jogaê. Telefone: ${reservation.guestPhone}`
-                    : 'Reserva no Jogaê.',
+                    ? `Reserva no Revezou. Telefone: ${reservation.guestPhone}`
+                    : 'Reserva no Revezou.',
                   startsAt: reservation.startsAt,
                   endsAt: reservation.endsAt,
                 })}

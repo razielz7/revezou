@@ -55,7 +55,7 @@ export default function LoginScreen() {
     <main className="plataforma plataforma--entry">
       <div className="plataforma-login card">
         <p className="plataforma-brand">
-          Jogaê <small>Plataforma · acesso do administrador</small>
+          Revezou <small>Plataforma · acesso do administrador</small>
         </p>
         {notice && !error && <p className="plataforma-notice" role="status">{notice}</p>}
 

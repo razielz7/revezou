@@ -1,0 +1,58 @@
+/* Marca Revezou. Só cores de tokens. */
+.revezou {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1;
+}
+
+.revezou__word {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.revezou__mark {
+  flex: none;
+  display: block;
+}
+
+.revezou__tile {
+  fill: var(--color-dark-navy);
+  /* aro fino para o símbolo não sumir em fundo navy (painel escuro) */
+  stroke: color-mix(in srgb, var(--on-brand) 28%, transparent);
+  stroke-width: 2;
+}
+
+.revezou__court,
+.revezou__swap {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.revezou__court {
+  stroke: var(--on-brand);
+  stroke-width: 3;
+}
+
+.revezou__swap {
+  stroke: var(--brand-action);
+  stroke-width: 3.5;
+}
+
+.revezou__swap .revezou__tip {
+  fill: var(--brand-action);
+  stroke-width: 1;
+}
+
+/* O ponto lima do texto "Revezou" não vale para o logo novo (o símbolo já leva a lima). */
+.landing__logo:has(.revezou)::after,
+.painel__brand:has(.revezou)::after,
+.painel__topbar-brand:has(.revezou)::after {
+  display: none;
+}
+
+.painel--collapsed .painel__brand .revezou__word {
+  display: none;
+}

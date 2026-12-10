@@ -3,7 +3,7 @@ import { useDocumentTitle } from '../shared/hooks/useDocumentTitle'
 import './NotFoundPage.css'
 
 export default function NotFoundPage() {
-  useDocumentTitle('Página não encontrada · Jogaê')
+  useDocumentTitle('Página não encontrada · Revezou')
 
   return (
     <main className="not-found">

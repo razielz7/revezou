@@ -81,7 +81,7 @@ export default function OverviewScreen() {
             <Stat label="Arenas com reserva" value={`${totals.activeOrganizations} de ${totals.organizations}`} note="no período" />
             <Stat label="Quadras" value={totals.courts} note={`${plural(totals.newCourts, 'nova', 'novas')} no período`} />
             <Stat label="Reservas" value={totals.reservations} delta={delta(totals.reservations, totals.previousReservations)} />
-            <Stat label="Valor reservado" value={money(totals.bookedValue)} delta={delta(totals.bookedValue, totals.previousBookedValue)} note="movimento das arenas, não é faturamento do Jogaê" />
+            <Stat label="Valor reservado" value={money(totals.bookedValue)} delta={delta(totals.bookedValue, totals.previousBookedValue)} note="movimento das arenas, não é faturamento do Revezou" />
             <Stat label="Jogadores" value={totals.players} note={`${plural(totals.newPlayers, 'novo', 'novos')} no período`} />
           </section>
 

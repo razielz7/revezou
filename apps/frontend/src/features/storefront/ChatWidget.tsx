@@ -69,7 +69,7 @@ export default function ChatWidget({
   logoUrl = null,
   slug = null,
 }: ChatWidgetProps) {
-  const displayName = assistantName?.trim() || 'Jogaê'
+  const displayName = assistantName?.trim() || 'Revezou'
   const initial = displayName.charAt(0).toUpperCase()
   const [internalOpen, setInternalOpen] = useState(false)
   const isOpen = open ?? internalOpen

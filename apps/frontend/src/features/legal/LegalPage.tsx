@@ -6,11 +6,11 @@ import './LegalPage.css'
 
 export default function LegalPage({ kind }: { kind: 'termos' | 'privacidade' }) {
   const doc = kind === 'termos' ? TERMS : PRIVACY
-  // Dentro da lojinha de uma arena (/:slug/termos) o cabeçalho, as cores e o logo são os dela; fora, é o Jogaê.
+  // Dentro da lojinha de uma arena (/:slug/termos) o cabeçalho, as cores e o logo são os dela; fora, é o Revezou.
   const { slug } = useParams<{ slug?: string }>()
   const embedded = Boolean(slug)
   const base = slug ? `/${slug}` : ''
-  useDocumentTitle(embedded ? doc.title : `${doc.title} · Jogaê`)
+  useDocumentTitle(embedded ? doc.title : `${doc.title} · Revezou`)
 
   return (
     <div className={`legal${embedded ? ' legal--embedded' : ''}`}>
@@ -26,7 +26,7 @@ export default function LegalPage({ kind }: { kind: 'termos' | 'privacidade' }) 
       ) : (
       <header className="legal__nav">
         <Link to="/" className="legal__logo">
-          Jogaê
+          Revezou
         </Link>
         <nav aria-label="Documentos">
           <Link to="/termos" aria-current={kind === 'termos' ? 'page' : undefined}>

@@ -1,4 +1,4 @@
-/* Service worker do Jogaê (PWA). Estratégias:
+/* Service worker do Revezou (PWA). Estratégias:
  * - Navegação (HTML): rede primeiro; sem rede, mostra /offline.html.
  * - /assets/* (arquivos com hash no nome): cache primeiro.
  * - API (/api) e qualquer outra origem: nunca passam pelo cache (dados sempre frescos, sem vazar sessão). */
